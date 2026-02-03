@@ -1,5 +1,5 @@
 [project]
-name = "ms-fabric-mcp"
+name = "iflow-mcp_aci-labs_ms-fabric-mcp"
 version = "0.1.0"
 description = "Add your description here"
 readme = "README.md"
@@ -27,4 +27,4 @@ dependencies = [
 packages = ["helpers", "helpers.clients", "helpers.formatters", "helpers.utils"]
 
 [project.scripts]
-mcp = "mcp.cli:app [cli]"
+iflow-mcp-aci-labs-ms-fabric-mcp = "fabric_mcp:main"
